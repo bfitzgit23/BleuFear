@@ -7,5 +7,6 @@ Encoding=UTF-8
 [X-GNOME-Metatheme]
 GtkTheme=BleuFear
 MetacityTheme=BleuFear
+XfwmTheme=BleuFear
 CursorTheme=default
 ButtonLayout=close,minimize,maximize:

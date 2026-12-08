@@ -47,7 +47,7 @@ PanelAppletFrame {
 }
 
 PanelApplet .button {
-    -GtkButton-inner-border: 2;
+    
 
     border-width: 0;
     border-radius: 0;

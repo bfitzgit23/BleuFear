@@ -64,3 +64,6 @@
 @import url("apps/granite-widgets.css");
 @import url("apps/nemo.css");
 @import url("apps/unity.css");
+
+/* Xfce 4.20 / GTK 3.24 layer: modern widgets, panel, whiskermenu, notifyd. */
+@import url("xfce-4.20.css");

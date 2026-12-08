@@ -3,63 +3,63 @@
 
 /* default */
 * {
-    engine: none;
+    
 
     border-width: 1px;
 
     background-clip: padding-box;
     background-origin: border-box;
 
-    -GtkArrow-arrow-scaling: 0.5;
-    -GtkButton-child-displacement-x: 0;
-    -GtkButton-child-displacement-y: 0;
-    -GtkButton-default-border: 0;
-    -GtkButton-image-spacing: 0;
-    -GtkButton-inner-border: 1;
-    -GtkButton-interior-focus: true;
-    -GtkCheckButton-indicator-size: 16;
-    -GtkCheckMenuItem-indicator-size: 12;
-    -GtkEntry-inner-border: 1;
-    -GtkEntry-progress-border: 0;
-    -GtkExpander-expander-size: 11;
-    -GtkHTML-link-color: @link_color;
-    -GtkIMHtml-hyperlink-color: @link_color;
-    -GtkMenu-horizontal-padding: 0;
-    -GtkMenu-vertical-padding: 0;
-    -GtkMenuItem-arrow-scaling: 0.5;
-    -GtkMenuBar-internal-padding: 0;
-    -GtkNotebook-initial-gap: 0;
-    -GtkPaned-handle-size: 3;
-    -GtkProgressBar-min-horizontal-bar-height: 10;
-    -GtkProgressBar-min-vertical-bar-width: 10;
-    -GtkRange-slider-width: 10;
-    -GtkRange-stepper-size: 10;
-    -GtkRange-stepper-spacing: 0;
-    -GtkRange-trough-border: 0;
-    -GtkRange-trough-under-steppers: 1;
-    -GtkScrollbar-activate-slider: 1;
-    -GtkScrollbar-has-backward-stepper: false;
-    -GtkScrollbar-has-forward-stepper: false;
-    -GtkScrollbar-min-slider-length: 100;
-    -GtkScrolledWindow-scrollbar-spacing: 0;
-    -GtkScrolledWindow-scrollbars-within-bevel: 1;
-    -GtkSeparatorMenuItem-horizontal-padding: 0;
-    -GtkStatusbar-shadow-type: none;
-    -GtkTextView-error-underline-color: @error_color;
-    -GtkToolbar-internal-padding: 0;
-    -GtkToolButton-icon-spacing: 6;
-    -GtkToolItemGroup-expander-size: 11;
-    -GtkTreeView-expander-size: 11;
-    -GtkTreeView-vertical-separator: 0;
-    -GtkWidget-focus-line-width: 1;
-    -GtkWidget-focus-padding: 0;
-    -GtkWidget-link-color: @link_color;
-    -GtkWidget-separator-height: 1;
-    -GtkWidget-separator-width: 1;
-    -GtkWidget-visited-link-color: @link_color;
-    -GtkWidget-wide-separators: true;
-    -GtkWindow-resize-grip-height: 0;
-    -GtkWindow-resize-grip-width: 0;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     -WnckTasklist-fade-overlay-rect: 0;
 
     outline-color: alpha(@theme_fg_color, 0.3);
@@ -184,8 +184,8 @@ GtkAssistant .sidebar {
  * button *
  **********/
 .button {
-    -GtkWidget-focus-padding: 1;
-    -GtkWidget-focus-line-width: 0;
+    
+    
 
     padding: 3px;
 }
@@ -770,8 +770,8 @@ GtkInfoBar,
 }
 
 .floating-bar .button {
-    -GtkButton-image-spacing: 0;
-    -GtkButton-inner-border: 0;
+    
+    
 
     border-style: none;
     background-color: transparent;
@@ -836,7 +836,7 @@ GtkComboBox .menu {
  * menubar *
  ***********/
 .menubar {
-    -GtkWidget-window-dragging: true;
+    
 
     border-width: 0;
     color: @theme_fg_color;
@@ -1080,13 +1080,13 @@ GtkProgressBar {
 
 /* level bars as used for password quality or remaining power */
 GtkLevelBar {
-    -GtkLevelBar-min-block-width: 34;
-    -GtkLevelBar-min-block-height: 3;
+    
+    
 }
 
 GtkLevelBar.vertical {
-    -GtkLevelBar-min-block-width: 3;
-    -GtkLevelBar-min-block-height: 34;
+    
+    
 }
 
 .level-bar.trough {
@@ -1159,13 +1159,13 @@ GtkLevelBar.vertical {
 }
 
 GtkScale {
-    -GtkRange-slider-width: 14;
-    -GtkRange-trough-border: 1;
-    -GtkScale-slider-length: 14;
+    
+    
+    
 }
 
 GtkScale.vertical {
-    -GtkScale-slider-length: 14;
+    
 }
 
 GtkScale.slider {
@@ -1353,8 +1353,8 @@ GtkScrolledWindow GtkViewport.frame {
 }
 
 .menuitem.separator {
-    -GtkMenuItem-horizontal-padding: 0;
-    -GtkWidget-separator-height: 1;
+    
+    
 
     border-color: shade(@theme_bg_color, 1.12);
     color: shade(@theme_bg_color, 1.12);
@@ -1362,9 +1362,9 @@ GtkScrolledWindow GtkViewport.frame {
 
 GtkComboBox .separator {
     /* always disable separators */
-    -GtkWidget-wide-separators: true;
-    -GtkWidget-horizontal-separator: 0;
-    -GtkWidget-vertical-separator: 0;
+    
+    
+    
 }
 
 /***********
@@ -1557,7 +1557,7 @@ GtkTextView {
 .primary-toolbar,
 .primary-toolbar .toolbar,
 .primary-toolbar.toolbar {
-    -GtkWidget-window-dragging: true;
+    
 
     padding: 3px;
     border-width: 0 0 1px 0;
@@ -1638,7 +1638,7 @@ GtkTextView {
 
 /* inline-toolbar */
 .inline-toolbar.toolbar {
-    -GtkToolbar-button-relief: normal;
+    
 
     padding: 3px;
     border-width: 1px;
